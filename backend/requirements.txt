@@ -1,0 +1,40 @@
+# FastAPI y servidor
+fastapi==0.109.0
+uvicorn[standard]==0.25.0
+python-multipart==0.0.6
+
+# Base de datos
+sqlalchemy==2.0.25
+pymysql==1.1.0
+motor==3.3.2
+pymongo==4.6.1
+
+# Autenticación y seguridad
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+pydantic-settings==2.1.0
+
+# Validación
+pydantic==2.5.3
+email-validator==2.1.0
+
+# Tareas asíncronas
+celery==5.3.4
+redis==5.0.1
+
+# Generación de QR
+qrcode[pil]==7.4.2
+Pillow==10.1.0
+
+# Utilidades
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Testing (opcional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Migraciones
+alembic==1.13.1
